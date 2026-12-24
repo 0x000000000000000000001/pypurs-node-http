@@ -1,0 +1,90 @@
+package:
+  name: node-http
+  dependencies:
+    - arraybuffer-types
+    - contravariant
+    - effect
+    - foreign
+    - foreign-object
+    - maybe
+    - node-buffer
+    - node-net
+    - node-streams
+    - node-tls
+    - node-url
+    - nullable
+    - options
+    - prelude
+    - unsafe-coerce
+  test:
+    main: Test.Main
+    dependencies:
+      - arrays
+      - assert
+      - console
+      - either
+      - exceptions
+      - foldable-traversable
+      - minibench
+      - partial
+      - refs
+      - st
+      - tailrec
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    arraybuffer-types:
+      git: "https://github.com/0x000000000000000000001/pypurs-arraybuffer-types.git"
+      ref: "main"
+    arrays:
+      git: "https://github.com/0x000000000000000000001/pypurs-arrays.git"
+      ref: "main"
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    exceptions:
+      git: "https://github.com/0x000000000000000000001/pypurs-exceptions.git"
+      ref: "main"
+    foldable-traversable:
+      git: "https://github.com/0x000000000000000000001/pypurs-foldable-traversable.git"
+      ref: "main"
+    foreign:
+      git: "https://github.com/0x000000000000000000001/pypurs-foreign.git"
+      ref: "main"
+    foreign-object:
+      git: "https://github.com/0x000000000000000000001/pypurs-foreign-object.git"
+      ref: "main"
+    node-buffer:
+      git: "https://github.com/0x000000000000000000001/pypurs-node-buffer.git"
+      ref: "main"
+    node-net:
+      git: "https://github.com/0x000000000000000000001/pypurs-node-net.git"
+      ref: "main"
+    node-streams:
+      git: "https://github.com/0x000000000000000000001/pypurs-node-streams.git"
+      ref: "main"
+    nullable:
+      git: "https://github.com/0x000000000000000000001/pypurs-nullable.git"
+      ref: "main"
+    partial:
+      git: "https://github.com/0x000000000000000000001/pypurs-partial.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    refs:
+      git: "https://github.com/0x000000000000000000001/pypurs-refs.git"
+      ref: "main"
+    st:
+      git: "https://github.com/0x000000000000000000001/pypurs-st.git"
+      ref: "main"
+    unsafe-coerce:
+      git: "https://github.com/0x000000000000000000001/pypurs-unsafe-coerce.git"
+      ref: "main"
